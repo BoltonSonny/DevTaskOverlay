@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTaskOverlay</title>
+    <link rel="stylesheet" href="/overlay/style.css">
+</head>
+<body>
+
+    <main class="overlay-container">
+
+        <header class="overlay-header">
+            <span class="accent-line"></span>
+            <div>
+                <p class="eyebrow">STREAM TASKS</p>
+                <h1>Today's Goals</h1>
+            </div>
+        </header>
+
+        <section class="progress-section">
+            <div class="progress-info">
+                <span>PROGRESS</span>
+                <span id="progressText">0 / 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <section id="taskList" class="task-list"></section>
+
+    </main>
+
+    <script src="/overlay/script.js"></script>
+</body>
+</html>

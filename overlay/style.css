@@ -1,0 +1,158 @@
+
+:root {
+    --blue: #38a9f5;
+    --white: #ffffff;
+    --muted: #a0a0a0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--white);
+}
+
+.overlay-container {
+    width: 360px;
+    padding: 20px;
+    background: rgba(10, 10, 10, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+}
+
+.overlay-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.accent-line {
+    width: 4px;
+    height: 42px;
+    background: var(--blue);
+    border-radius: 2px;
+}
+
+.eyebrow {
+    margin: 0 0 5px;
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.overlay-header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.progress-section {
+    margin-bottom: 20px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 1px;
+}
+
+.progress-bar {
+    height: 6px;
+    width: 100%;
+    background: #292929;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background: var(--blue);
+    transition: width 0.4s ease;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+}
+
+.task-item.current {
+    border-color: var(--blue);
+    background: rgba(56, 169, 245, 0.10);
+}
+
+.task-item.completed {
+    opacity: 0.45;
+}
+
+.task-indicator {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #666666;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.task-item.current .task-indicator {
+    border-color: var(--blue);
+    color: var(--blue);
+}
+
+.task-item.completed .task-indicator {
+    border-color: var(--blue);
+    background: var(--blue);
+    color: #000000;
+}
+
+.task-title {
+    flex: 1;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+}
+
+.current-label {
+    font-size: 9px;
+    font-weight: 800;
+    color: var(--blue);
+    letter-spacing: 1px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 18px;
+    color: var(--muted);
+    font-size: 13px;
+}

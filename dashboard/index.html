@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTaskOverlay</title>
+    <link rel="stylesheet" href="/dashboard/style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header>
+            <div>
+                <p class="eyebrow">STREAM TOOLS</p>
+                <h1>Task Manager</h1>
+            </div>
+            <div class="status">
+                <span class="status-dot"></span>
+                LOCAL
+            </div>
+        </header>
+
+        <section class="progress-card">
+            <div class="progress-top">
+                <div>
+                    <p class="label">SESSION PROGRESS</p>
+                    <h2 id="progressText">0 / 0 completed</h2>
+                </div>
+                <strong id="progressPercent">0%</strong>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <section class="add-section">
+            <form id="taskForm">
+                <input
+                    id="taskInput"
+                    type="text"
+                    placeholder="Add a new task..."
+                    maxlength="120"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="add-button">ADD TASK</button>
+            </form>
+        </section>
+
+        <section class="tasks-section">
+            <div class="section-header">
+                <h2>Your Tasks</h2>
+                <span id="taskCount">0 TASKS</span>
+            </div>
+
+            <div id="taskList"></div>
+        </section>
+
+        <footer>
+            <button id="resetButton" class="reset-button">
+                RESET COMPLETED
+            </button>
+        </footer>
+
+    </main>
+
+    <script src="/dashboard/script.js"></script>
+</body>
+</html>
